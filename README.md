@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d3b66,100:2e9ef7&height=200&section=header&text=Seif%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Payments%20Engineer%20%E2%80%A2%20ISO%208583%20%E2%80%A2%20HSM%20%26%20Key%20Management&descSize=18&descAlignY=55&animation=fadeIn" width="100%" alt="header"/>
+<img src="assets/header.png" width="100%" alt="Seif Ahmed - Payments Engineer"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2E9EF7&center=true&vCenter=true&width=640&lines=Payments+Engineer+%40+enza;ISO+8583+%7C+HSM+%7C+Card+Personalization;Visa+%2F+Mastercard+Scheme+Operations;Competitive+Programmer+%7C+Problem+Solver" alt="Typing SVG" /></a>
 
@@ -92,4 +92,4 @@ Payment systems implementation, transaction troubleshooting with client banks, s
 <img src="https://komarev.com/ghpvc/?username=seifahmed11&label=Profile%20views&color=2e9ef7&style=for-the-badge" alt="profile views"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e9ef7,50:0d3b66,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.png" width="100%" alt=""/>
